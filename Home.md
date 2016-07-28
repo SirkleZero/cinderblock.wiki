@@ -1,6 +1,5 @@
 # Cinderblock - A lean object oriented framework for .NET
-
-## Release Notes
+The Cinderblock wiki contains information about how to use the framework and it's release notes. If you have a request for a particular sample, create an issue and we'll see what can be created.
 
 ## Examples: OO Modeling
 * [Your first object](first-object)
@@ -12,3 +11,6 @@
 * [Hashing a Password](hashing-passwords)
 * [Encrypting Data](encrypting-data)
 * [Decrypting Data](decrypting-data)
+
+## Release Notes
+Up to date [release notes can be found here](release-notes).
