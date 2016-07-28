@@ -1,1 +1,9 @@
-* testing
+## Examples: OO Modeling
+* Creating your first object
+* Creating your first repository
+* Creating your first factory
+* Creating commands
+
+## Examples: Security & Cryptography
+* Hashing a Password
+* Encrypting Data
