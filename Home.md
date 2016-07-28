@@ -3,7 +3,7 @@
 ## Release Notes
 
 ## Examples: OO Modeling
-* Your first object
+* [Link Text](first-object)
 * Your first repository
 * Your first factory
 * Creating commands
