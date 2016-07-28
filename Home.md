@@ -3,11 +3,12 @@
 ## Release Notes
 
 ## Examples: OO Modeling
-* Creating your first object
-* Creating your first repository
-* Creating your first factory
+* Your first object
+* Your first repository
+* Your first factory
 * Creating commands
 
 ## Examples: Security & Cryptography
 * Hashing a Password
 * Encrypting Data
+* Decrypting Data
