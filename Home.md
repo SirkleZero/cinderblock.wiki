@@ -4,6 +4,7 @@ The Cinderblock wiki contains information about how to use the framework and it'
 Before you dive too deeply into the code, check out [the philosophy behind the design of Cinderblock](design-philosophy).
 
 ## Examples: OO Modeling
+* [Framework Walkthrough](framework-walkthrough)
 * [Your first object](first-object)
 * [Your first repository](first-repository)
 * [Your first factory](first-factory)
